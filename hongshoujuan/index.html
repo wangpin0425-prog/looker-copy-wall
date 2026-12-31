@@ -1,0 +1,22 @@
+<!DOCTYPE html><html lang="zh-CN"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1"><title>荭手绢 · 朋友圈文案</title>
+<style>*{box-sizing:border-box;margin:0;padding:0}body{background:#f6f2ea;color:#1f1b16;font-family:'PingFang SC','Microsoft YaHei',system-ui,sans-serif;padding:0 0 56px}.wrap{max-width:1100px;margin:0 auto;padding:0 20px}header{padding:52px 0 24px;border-bottom:1px solid #e2d9cb;margin-bottom:28px}.mk{display:inline-block;font-size:12px;letter-spacing:.26em;color:#9a3324;border:1px solid #d8c3b8;border-radius:3px;padding:5px 12px;margin-bottom:16px}h1{font-family:'Songti SC',serif;font-size:32px;font-weight:700}h1 em{font-style:normal;color:#9a3324}.meta{margin-top:10px;font-size:13px;color:#8a8175;line-height:1.9}.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(330px,1fr));gap:20px;align-items:start}.card{background:#fffdf8;border:1px solid #e2d9cb;border-radius:14px;padding:22px 22px 18px}.theme{font-family:'Songti SC',serif;font-size:19px;font-weight:600;margin-bottom:14px}.body{white-space:pre-wrap;word-break:break-word;font-size:14px;line-height:2;color:#332d25}.btn{margin-top:16px;border:1px solid #e2d9cb;background:#fff;color:#1f1b16;font-family:inherit;font-size:12px;padding:6px 13px;border-radius:7px;cursor:pointer}.btn.ok{background:#9a3324;border-color:#9a3324;color:#fff}.empty{padding:80px 0;text-align:center;color:#8a8175}#toast{position:fixed;left:50%;bottom:30px;transform:translate(-50%,16px);background:#1f1b16;color:#f6f2ea;font-size:13px;padding:10px 20px;border-radius:100px;opacity:0;transition:.22s;pointer-events:none}#toast.on{opacity:1;transform:translate(-50%,0)}@media(max-width:640px){.grid{grid-template-columns:1fr;gap:16px}h1{font-size:26px}}</style></head><body><div class="wrap"><header>
+<div class="mk">荭手绢</div><h1>朋友圈<em>文案</em></h1>
+<div class="meta">共 2 条 · 点「复制全文」直接粘贴发圈</div></header>
+<div class="grid"><article class="card"><h2 class="theme">元旦</h2><div class="body">「荭手绢·功夫东北菜」
+❄️ 𝟐𝟎𝟐𝟕 · 𝑯𝒂𝒑𝒑𝒚 𝑵𝒆𝒘 𝒀𝒆𝒂𝒓
+↟↟  新岁启封，东北有约 ↟↟ 
+↟↟ 慢腌｜慢炸｜慢炖 ↟↟ 
+↟ 一餐一味，都是东北的热情 ↟ 
+🐑 羊年新春，来荭手绢</div><button class="btn" data-i="0">复制全文</button></article><article class="card"><h2 class="theme">腊八</h2><div class="body">「荭手绢·功夫东北菜」
+↟ 𝟐𝟎𝟐𝟕 · 𝑫𝒆𝒆𝒑 𝑾𝒊𝒏𝒕𝒆𝒓 ↟
+↟↟ 腊八暖岁，静候年香 ↟↟
+↟↟ 一席热乎，暖意绵长 ↟↟
+腊八佳节，荭手绢邀您来坐</div><button class="btn" data-i="1">复制全文</button></article></div></div><div id="toast">已复制</div>
+<script>
+var RAW=["「荭手绢·功夫东北菜」\n❄️ 𝟐𝟎𝟐𝟕 · 𝑯𝒂𝒑𝒑𝒚 𝑵𝒆𝒘 𝒀𝒆𝒂𝒓\n↟↟  新岁启封，东北有约 ↟↟ \n↟↟ 慢腌｜慢炸｜慢炖 ↟↟ \n↟ 一餐一味，都是东北的热情 ↟ \n🐑 羊年新春，来荭手绢", "「荭手绢·功夫东北菜」\n↟ 𝟐𝟎𝟐𝟕 · 𝑫𝒆𝒆𝒑 𝑾𝒊𝒏𝒕𝒆𝒓 ↟\n↟↟ 腊八暖岁，静候年香 ↟↟\n↟↟ 一席热乎，暖意绵长 ↟↟\n腊八佳节，荭手绢邀您来坐"];
+function toast(m){var t=document.getElementById('toast');t.textContent=m;t.classList.add('on');clearTimeout(t._h);t._h=setTimeout(function(){t.classList.remove('on')},1600)}
+function copyText(x){try{if(navigator.clipboard&&window.isSecureContext){return navigator.clipboard.writeText(x).then(function(){return true})}}catch(e){}
+try{var a=document.createElement('textarea');a.value=x;a.style.cssText='position:fixed;top:0;left:0;opacity:0';document.body.appendChild(a);a.focus();a.select();var ok=document.execCommand('copy');a.remove();return Promise.resolve(ok)}catch(e){return Promise.resolve(false)}}
+document.addEventListener('click',function(e){var b=e.target.closest('button.btn');if(!b)return;copyText(RAW[+b.dataset.i]).then(function(ok){if(!ok){toast('复制被拦截，请长按选中');return}var o=b.textContent;b.classList.add('ok');b.textContent='已复制 ✓';setTimeout(function(){b.classList.remove('ok');b.textContent=o},1500)})});
+</script></body></html>
